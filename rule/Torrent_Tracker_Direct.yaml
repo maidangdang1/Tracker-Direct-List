@@ -1,7 +1,7 @@
 # Generated from rule/Torrent_Tracker_Direct.yaml
 # REPO: https://github.com/ngosang/trackerslist
 # SOURCE: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt
-# TOTAL: 77
+# TOTAL: 78
 
 payload:
   - DOMAIN-SUFFIX,004430.xyz
@@ -33,6 +33,7 @@ payload:
   - DOMAIN-SUFFIX,tr.btube3.com
   - DOMAIN-SUFFIX,tr.highstar.shop
   - DOMAIN-SUFFIX,tr.nyacat.pw
+  - DOMAIN-SUFFIX,tr3.ysagin.top
   - DOMAIN-SUFFIX,tr4ck3r.duckdns.org
   - DOMAIN-SUFFIX,track3r.site
   - DOMAIN-SUFFIX,tracker-udp.gbitt.info
