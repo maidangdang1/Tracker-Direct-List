@@ -1,7 +1,7 @@
 # Generated from rule/Torrent_Tracker_Direct.yaml
 # REPO: https://github.com/ngosang/trackerslist
 # SOURCE: https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_all.txt
-# TOTAL: 79
+# TOTAL: 80
 
 payload:
   - DOMAIN-SUFFIX,004430.xyz
@@ -52,11 +52,12 @@ payload:
   - DOMAIN-SUFFIX,tracker.ducks.party
   - DOMAIN-SUFFIX,tracker.edkj.club
   - DOMAIN-SUFFIX,tracker.evergarden.uk
-  - DOMAIN-SUFFIX,tracker.fnix.net
+  - DOMAIN-SUFFIX,tracker.filemail.com
   - DOMAIN-SUFFIX,tracker.foreverpirates.co
   - DOMAIN-SUFFIX,tracker.gcrenwp.top
   - DOMAIN-SUFFIX,tracker.gmi.gd
   - DOMAIN-SUFFIX,tracker.ilibr.org
+  - DOMAIN-SUFFIX,tracker.iperson.xyz
   - DOMAIN-SUFFIX,tracker.ixuexi.click
   - DOMAIN-SUFFIX,tracker.kagami.blog
   - DOMAIN-SUFFIX,tracker.mywaifu.best
