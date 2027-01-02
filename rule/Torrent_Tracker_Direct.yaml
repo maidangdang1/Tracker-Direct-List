@@ -50,6 +50,7 @@ payload:
   - DOMAIN-SUFFIX,tracker.ducks.party
   - DOMAIN-SUFFIX,tracker.edkj.club
   - DOMAIN-SUFFIX,tracker.evergarden.uk
+  - DOMAIN-SUFFIX,tracker.filemail.com
   - DOMAIN-SUFFIX,tracker.foreverpirates.co
   - DOMAIN-SUFFIX,tracker.gcrenwp.top
   - DOMAIN-SUFFIX,tracker.gmi.gd
@@ -72,7 +73,6 @@ payload:
   - DOMAIN-SUFFIX,tracker.startwork.cv
   - DOMAIN-SUFFIX,tracker.t-rb.org
   - DOMAIN-SUFFIX,tracker.theoks.net
-  - DOMAIN-SUFFIX,tracker.torrent.eu.org
   - DOMAIN-SUFFIX,tracker.torrents.observer
   - DOMAIN-SUFFIX,tracker.tryhackx.org
   - DOMAIN-SUFFIX,tracker.wildkat.net
